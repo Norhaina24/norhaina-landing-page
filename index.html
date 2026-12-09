@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Norhaina Angni | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="home" class="hero">
+
+    <!-- TECHNOLOGY BACKGROUND CAROUSEL -->
+    <div class="bg-slideshow">
+        <div class="bg-slide active"></div>
+        <div class="bg-slide"></div>
+        <div class="bg-slide"></div>
+    </div>
+
+    <div class="overlay"></div>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <h2>NORHAINA.</h2>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HERO CONTENT -->
+    <div class="hero-content">
+
+        <div class="profile-container">
+            <img id="profilePreview"
+                 src="images/norhaina.jpg"
+                 alt="Norhaina Angni"
+                 class="profile-picture">
+
+            <label for="profileUpload" class="upload-btn">
+                + Add My Picture
+            </label>
+
+            <input type="file"
+                   id="profileUpload"
+                   accept="image/*"
+                   hidden>
+        </div>
+
+        <p class="welcome">WELCOME TO MY PERSONAL WEBSITE</p>
+
+        <h1>Hello, I'm <span>Norhaina Angni</span></h1>
+
+        <h3>Student | Future IT Professional</h3>
+
+        <p class="description">
+            Welcome to my personal portfolio! I am passionate
+            about technology, creativity, and learning new things.
+            Explore my journey and discover my skills.
+        </p>
+
+        <a href="#about" class="explore-btn">Explore More →</a>
+
+    </div>
+
+    <!-- CAROUSEL CONTROLS -->
+    <button class="prev" id="prevBtn">&#10094;</button>
+    <button class="next" id="nextBtn">&#10095;</button>
+
+    <div class="dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
+
+</section>
+
+<section id="about" class="other-section">
+    <h2>About Me</h2>
+    <p>I am Norhaina Angni, a student passionate about technology.</p>
+</section>
+
+<section id="skills" class="other-section">
+    <h2>My Skills</h2>
+    <p>Programming, Creativity, Problem Solving and Web Development.</p>
+</section>
+
+<section id="contact" class="other-section">
+    <h2>Contact Me</h2>
+    <p>Thank you for visiting my portfolio!</p>
+</section>
+
+<script src="sketch.js"></script>
+</body>
+</html>
